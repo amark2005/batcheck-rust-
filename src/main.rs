@@ -25,9 +25,9 @@ fn main() {
         .unwrap();
     let heal = (full / fulldesign) * 100.0;
     if argu.show {
-        println!("Battery: {batcap}% ");
+        println!("Battery: {:.2}% ", batcap);
     }
     if argu.hp {
-        println!("Battery Health: {heal}%");
+        println!("Battery Health: {:.2}%", heal);
     }
 }
